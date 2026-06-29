@@ -1291,7 +1291,7 @@ const CSS = `
   input::placeholder { color: rgba(255,242,229,0.4); }
   @media (max-width: 820px) {
     .qFade { animation-duration: .4s; }
-    .heroNameOverlay { right: 50% !important; transform: translateX(50%); top: auto !important; bottom: 22% !important; text-align: center !important; }
+    .heroNameOverlay { right: 50% !important; transform: translateX(50%); top: 7% !important; bottom: auto !important; text-align: center !important; }
   }
   @media (prefers-reduced-motion: reduce) {
     * { animation: none !important; transition: none !important; }
