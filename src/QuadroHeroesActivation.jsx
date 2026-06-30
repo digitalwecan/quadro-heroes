@@ -144,15 +144,6 @@ const QUESTIONS = [
     ],
   },
   {
-    q: "A colleague is struggling and falling behind. How do you show up?",
-    a: [
-      { t: "QUANTA", label: "I try to understand what's actually blocking them before offering anything." },
-      { t: "AURA",   label: "I check in on how they're doing as a person before I say a word about the work." },
-      { t: "BYTE",   label: "I look for something practical that makes the load lighter." },
-      { t: "FLUX",   label: "I push them to drop what's not working and try a different approach entirely." },
-    ],
-  },
-  {
     q: "The project is behind and the team needs a win. You...",
     a: [
       { t: "FLUX",   label: "Suggest cutting scope and relaunching with something bolder and more focused." },
@@ -168,51 +159,6 @@ const QUESTIONS = [
       { t: "QUANTA", label: "I spent most of it inside a problem that was genuinely complicated." },
       { t: "FLUX",   label: "I moved something forward that had been stuck for too long." },
       { t: "BYTE",   label: "I got into a flow state and the thing I built actually works." },
-    ],
-  },
-  {
-    q: "You're running a workshop for the team. What does it look like?",
-    a: [
-      { t: "BYTE",   label: "Tight structure, clear objectives, no wasted time." },
-      { t: "QUANTA", label: "Evidence first. I want people to leave knowing how to think about the problem." },
-      { t: "FLUX",   label: "I open with the question no one's thought to ask yet." },
-      { t: "AURA",   label: "Collaborative. The room builds the answer together \u2014 I'm not delivering it to them." },
-    ],
-  },
-  {
-    q: "Leadership announces a bold new direction for the company. Your reaction?",
-    a: [
-      { t: "BYTE",   label: "Good. Now tell me what needs to be built to make it real." },
-      { t: "AURA",   label: "Are we actually bringing people with us, or are we getting ahead of them?" },
-      { t: "FLUX",   label: "About time. The old direction wasn't going to take us far enough." },
-      { t: "QUANTA", label: "Let's look at what we actually know before we call this bold." },
-    ],
-  },
-  {
-    q: "You have a full week with no obligations. Just work, however you want. You...",
-    a: [
-      { t: "QUANTA", label: "Go deep into one thing I've never had proper time to understand." },
-      { t: "AURA",   label: "Spend it with the people across the organisation I never get enough time with." },
-      { t: "BYTE",   label: "Finally build the thing I've been sketching in my head for months." },
-      { t: "FLUX",   label: "Map out what the next version of this team could actually look like." },
-    ],
-  },
-  {
-    q: "The team is split on a big decision and no one's moving. You...",
-    a: [
-      { t: "BYTE",   label: "Propose a small test. We'll learn more in a week than from another hour of debate." },
-      { t: "AURA",   label: "Start a real conversation. I want to understand what's underneath each position." },
-      { t: "QUANTA", label: "Find the assumption everyone's arguing about and go look for evidence." },
-      { t: "FLUX",   label: "Reframe the question. Half the time the real choice isn't the one being debated." },
-    ],
-  },
-  {
-    q: "You discover a process that's been in place for years is quietly inefficient. You...",
-    a: [
-      { t: "AURA",   label: "Talk to the people who depend on it before touching a thing." },
-      { t: "QUANTA", label: "Find out why it was set up this way in the first place." },
-      { t: "BYTE",   label: "Redesign it. I've probably already got a cleaner version in my head." },
-      { t: "FLUX",   label: "Escalate it. This is exactly the kind of thing we should be fixing." },
     ],
   },
   {
@@ -633,45 +579,6 @@ function Hero({ hi, setHi, start, rm }) {
         </div>
       </div>
 
-      {/* Hero name — absolutely positioned on right, per-hero vertical offset */}
-      <div
-        className="qFade heroNameOverlay"
-        key={t.key}
-        style={{
-          position: "absolute",
-          right: "8%",
-          top: t.nameTop,
-          textAlign: "right",
-          zIndex: 2,
-          pointerEvents: "none",
-        }}
-      >
-        <div
-          style={{
-            fontSize: "clamp(52px, 6.5vw, 86px)",
-            fontWeight: 800,
-            letterSpacing: "-0.02em",
-            lineHeight: 1,
-            color: t.key === "FLUX" ? "#fff" : t.color,
-            textShadow: `0 0 60px ${t.glow}, 0 2px 40px rgba(0,0,0,0.6)`,
-          }}
-        >
-          {t.name.toUpperCase()}
-        </div>
-        <div
-          style={{
-            fontSize: "clamp(13px, 1.2vw, 16px)",
-            letterSpacing: "0.12em",
-            textTransform: "uppercase",
-            color: "#FFF2E5",
-            opacity: 0.88,
-            marginTop: 8,
-            textShadow: "0 1px 12px rgba(0,0,0,0.8)",
-          }}
-        >
-          {t.hero}.
-        </div>
-      </div>
     </main>
   );
 }
